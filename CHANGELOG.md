@@ -1,5 +1,12 @@
 # Changelog
 
+## [01.12.2026]
+
+### Dodano
+
+Nowe obszary:
+ - ZL07, ZL09, ZL09, ZL10 dla `lasy`
+
 ## [19.11.2026]
 
 ### Dodano
