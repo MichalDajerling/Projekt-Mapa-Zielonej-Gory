@@ -15,7 +15,7 @@ const cmentarzeData = {
     nazwa: "Cmentarz żydowski",
     kategoria: "Cmentarz",
     opis: "Opis i szczegółowe informacje dotyczące cmentarza ZC02.",
-    dzialki: "305/2, 538, 309/3, 309/4, 304, 308/4, 308/3, 308/1, 306, 302/3",
+    dzialki: "302/3, 304, 305/2, 306, 308/1, 308/3, 308/4, 309/3, 309/4, 309/5, 538",
     galeria: [
       {podpis: "Tablica informacyjna, w tle dziki porost okolicy cmentarza"},
       {podpis: "Kaplica cmentarna i pozostałość betonowego ogrodzenia z końca XX w."},

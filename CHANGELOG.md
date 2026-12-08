@@ -1,5 +1,25 @@
 # Changelog
 
+## [08.12.2026]
+
+### Dodano
+
+- Nowe obszary:
+  - ZL10, ZL11, ZL12, ZL13, ZL14 dla `lasy`
+- Nr działek dla:
+  - ZL10, ZL11, ZL12, ZL13, ZL14 (`lasy`)
+  - TW03 (`wsie`)
+- Brakujące nr działek dla:
+  - ZC02 (`cmentarze`)
+  - OW04 (`ogrody_willowe`)
+  - ZP01, ZP03, ZP16 (`parki_miejskie`)
+
+### Poprawiono
+
+- Obszar i nr działek dla:
+  - D02 (`tereny_komunikacji`)
+  - OW04 (`ogrody_willowe`)
+
 ## [01.12.2026]
 
 ### Dodano

@@ -3,7 +3,7 @@ const parkiMiejskieData = {
     nazwa: "Park Św. Trójcy",
     kategoria: "Park miejski",
     opis: "Opis i szczegółowe informacje dotyczące parku miejskiego ZP01.",
-    dzialki: "142, 143/7, 144/1, 144/3, 144/4, 169",
+    dzialki: "142, 143/7, 143/28, 143/29, 144/1, 144/3, 144/4, 144/5, 144/6, 169",
     galeria: [
       {podpis: "Centralna część założenia"},
       {podpis: "Wschodnia część założenia, niegdyś wykorzystywana jako miejsce rozstawiania obiektów wesołego miasteczka, cyrku itp."},
@@ -27,7 +27,7 @@ const parkiMiejskieData = {
     nazwa: "Nazwa parku miejskiego ZP03",
     kategoria: "Park miejski",
     opis: "Opis i szczegółowe informacje dotyczące parku miejskiego ZP03.",
-    dzialki: "160/2, 161, 162, 163/1, 163/2",
+    dzialki: "160/2, 161, 161/1, 161/2, 161/3, 162, 162/1, 162/2, 163/1, 163/2",
     galeria: [
       {podpis: "Widok na starodrzew w obrębie terenu UZ, przy obserwatorium"},
       {podpis: "Teren bezładny, widziany od strony ul. Braniborskiej"},
@@ -186,7 +186,7 @@ const parkiMiejskieData = {
     nazwa: "Ogród botaniczny Uniwersytetu Zielonogórskiego",
     kategoria: "Park miejski",
     opis: "Opis i szczegółowe informacje dotyczące parku miejskiego ZP16.",
-    dzialki: "954, 955, 121/2, 119/1, 118/3",
+    dzialki: "118/3, 119/1, 121/2, 954, 955, 955/1, 955/2",
     galeria: [
       {podpis: "Ogród botaniczny"},
       {podpis: "Ogród botaniczny"},
