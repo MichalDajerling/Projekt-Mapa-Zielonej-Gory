@@ -1,5 +1,16 @@
 # Changelog
 
+## [10.12.2026]
+
+### Dodano
+
+- Nowe obszary:
+  - OD04, OD05, OD06, OD07, OD08, OD09, OD10, OD11, OD12, OD13 dla `ogrody_dzialkowe`
+- Nr działek dla:
+  - OD04, OD05, OD06, OD07, OD08, OD09, OD10, OD11, OD12, OD13 (`ogrody_dzialkowe`)
+- Nazwy dla:
+  - OD04, OD06, OD07, OD08, OD09, OD10, OD11, OD12, OD13 (`ogrody_dzialkowe`)
+
 ## [08.12.2026]
 
 ### Dodano
