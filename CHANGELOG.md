@@ -1,5 +1,16 @@
 # Changelog
 
+## [15.12.2026]
+
+### Dodano
+
+- Nowe obszary:
+  - P03, P04, P05, P06, P07 dla `strefy_przem`
+- Nr działek dla:
+  - P03, P04, P05, P06, P07 (`strefy_przem`)
+- Galeria:
+  - ZL07, ZL08, ZL09, ZL10, ZL11, ZL12, ZL13, ZL14 (`lasy`)
+
 ## [10.12.2026]
 
 ### Dodano
