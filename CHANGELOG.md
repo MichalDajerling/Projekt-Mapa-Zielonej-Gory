@@ -1,5 +1,21 @@
 # Changelog
 
+## [18.12.2026]
+
+### Dodano
+
+- Nowe obszary:
+  - P08, P09, P10, P11 dla `strefy_przem`
+- Nr działek dla:
+  - P08, P09, P10, P11 (`strefy_przem`)
+- Nazwy dla:
+  - P08, P09 (`strefy_przem`)
+
+### Poprawiono
+
+- Brakujące nr działek dla:
+  - P07 (`strefy_przem`)
+
 ## [15.12.2026]
 
 ### Dodano
