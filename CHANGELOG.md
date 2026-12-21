@@ -1,5 +1,12 @@
 # Changelog
 
+## [19.12.2026]
+
+### Dodano
+
+- Galeria:
+  - P01, P02, P03, P04, P05, P06, P07, P08, P09, P10, P11 (`strefy_przem`)
+
 ## [18.12.2026]
 
 ### Dodano
