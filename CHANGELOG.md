@@ -1,5 +1,14 @@
 # Changelog
 
+## [21.12.2026]
+
+### Dodano
+
+- Nowe obszary:
+  - ZL15, ZL16 dla `lasy`
+- Nr działek dla:
+  - ZL15, ZL16 (`lasy`)
+
 ## [20.12.2026]
 
 ### Dodano
@@ -7,8 +16,6 @@
 - Nowe obszary:
   - TW04, TW05, TW06 dla `wsie`
 - Nr działek dla:
-  - TW04, TW05, TW06 (`wsie`)
-- Nazwy dla:
   - TW04, TW05, TW06 (`wsie`)
 
 ### Poprawiono
