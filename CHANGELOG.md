@@ -1,5 +1,12 @@
 # Changelog
 
+## [22.12.2026]
+
+### Dodano
+
+- Galeria:
+  - ZL15, ZL16 (`lasy`)
+
 ## [21.12.2026]
 
 ### Dodano
