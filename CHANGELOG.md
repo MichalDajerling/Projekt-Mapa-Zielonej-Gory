@@ -1,5 +1,14 @@
 # Changelog
 
+## [23.12.2026]
+
+### Dodano
+
+- Nowe obszary:
+  - R03, R04 dla `tereny_rol`
+- Nr działek dla:
+  - R03, R04 (`tereny_rol`)
+
 ## [22.12.2026]
 
 ### Dodano
