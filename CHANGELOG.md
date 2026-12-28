@@ -1,5 +1,12 @@
 # Changelog
 
+## [27.12.2026]
+
+### Dodano
+
+- Galeria:
+  - R01, R02, R03, R04 (`tereny_rol`)
+
 ## [23.12.2026]
 
 ### Dodano
